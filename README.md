@@ -14,7 +14,7 @@
 
 ## 🤖 About Me
 
-<table>
+<table align="center">
 <tr>
 <td width="33%" align="center">
 
@@ -57,6 +57,20 @@ I'm a **Python-focused AI Engineer** working primarily on **Generative AI and ba
 I build production-oriented AI applications using **Python, FastAPI, LLMs, RAG, LangChain, LangGraph, vector databases, and knowledge graphs**.
 
 Currently working as an **AI/ML Developer at Karkinos Healthcare**, building and deploying AI services and backend systems for healthcare workflows.
+
+---
+
+## 🏆 Achievements
+
+<div align="center">
+
+### Best Paper Award · AVARTA 2026
+
+**Artificial Intelligence and Machine Learning Track**
+
+International conference hosted by SASTRA Deemed University, technically sponsored by IEEE Madras Section
+
+</div>
 
 ---
 
@@ -107,7 +121,7 @@ Currently working as an **AI/ML Developer at Karkinos Healthcare**, building and
 
 # 🚀 Featured Projects
 
-<table>
+<table align="center">
 <tr>
 
 <td width="50%" valign="top">
@@ -246,7 +260,7 @@ A mental wellness platform combining **deep learning and conversational AI** for
 
 # 💼 Professional Experience
 
-<table>
+<table align="center">
 <tr>
 <td width="100%" valign="top">
 
@@ -256,10 +270,10 @@ A mental wellness platform combining **deep learning and conversational AI** for
 
 **Bangalore, India**
 
-- Engineered a call analysis pipeline processing **3,000+ patient calls**, handling transcription, multilingual summarization, sentiment analysis, and action-item extraction.
-- Built and deployed a **FastAPI-based Q&A and summarization pipeline** for large WGS reports, reducing token usage per call by **60%+**.
-- Integrated the company's internal AI framework across projects, working with LLM wrappers, agent management, OpenTelemetry-based tracing, guardrails, and DeepEval.
-- Worked with cross-functional teams to integrate AI services into production workflows, contributing to API design, backend integration, and system reliability.
+- Built an event-driven call analysis pipeline that has processed **5,000+ patient calls** across **5+ Indian languages**, covering transcription, sentiment analysis, and action-item extraction.
+- Developed a Q&A and summarization service used by doctors on large genomics reports, cutting LLM cost by **40%** (measured in LangSmith).
+- Migrated **5 production services** to the company's internal AI framework, adding PII guardrails, OpenTelemetry tracing, and structured logging.
+- Gathered requirements from doctors and Command Centre coordinators and turned them into production AI features.
 
 </td>
 </tr>
@@ -273,10 +287,10 @@ A mental wellness platform combining **deep learning and conversational AI** for
 
 **Chennai, India**
 
-- Built an AI-powered meeting summarization service using **FastAPI, Selenium, and LangGraph**.
-- Engineered a knowledge graph pipeline across **1,000+ diseases**, evaluating Neo4j against FalkorDB.
-- Built and deployed FastAPI backend services for AI-driven clinical workflows.
-- Diagnosed and resolved issues across APIs and data pipelines.
+- Owned the backend of an AI meeting intelligence service covering **100+ meetings** and generating structured summaries for **700+ patient cases**.
+- Re-architected meeting capture from a Selenium bot to a bot-free flow using Google Meet recordings.
+- Worked with the Core AI team to build a knowledge graph from **10,000+ symptoms and diseases**, benchmarking Neo4j and FalkorDB.
+- Reduced LLM spend by **40%** in one service with prompt caching, and added a human-in-the-loop approval step in another.
 
 </td>
 </tr>
@@ -290,9 +304,8 @@ A mental wellness platform combining **deep learning and conversational AI** for
 
 **Bangalore, India**
 
-- Developed backend-integrated AI agent systems using LangChain and CrewAI.
-- Worked on multi-agent architectures with API integration, fault tolerance, and execution reliability.
-- Improved API response handling and reduced workflow latency.
+- Built **Diagnowise**, an agentic-AI healthcare MVP, using CrewAI, LangChain, and FastAPI.
+- Developed agents for Neo4j-based disease prediction, structured medical reports, appointment scheduling, and voice-guided first aid.
 
 </td>
 </tr>
@@ -300,25 +313,9 @@ A mental wellness platform combining **deep learning and conversational AI** for
 
 ---
 
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=WhiteDev08&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WhiteDev08&layout=compact&langs_count=8&theme=radical" />
-
-<br><br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=WhiteDev08&theme=radical" />
-
-</div>
-
----
-
 # 🎓 Education & Certifications
 
-<table>
+<table align="center">
 <tr>
 
 <td width="50%" align="center">
